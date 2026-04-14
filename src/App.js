@@ -1,5 +1,6 @@
 import last from 'lodash.last';
 import debounce from 'lodash.debounce';
+import { Analytics } from '@vercel/analytics/react';
 import { ThemeProvider } from '@mui/system';
 import { Box, Grid } from '@mui/material';
 import { useCallback, useState } from 'react';
@@ -162,6 +163,7 @@ function App() {
           </Grid>
         </Grid>
         <Footer />
+        <Analytics />
       </Box>
     </ThemeProvider>
   );
